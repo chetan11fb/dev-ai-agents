@@ -56,6 +56,6 @@
     "test:parallel-worktree": "node --test scripts/parallel-worktree.test.mjs",
     "build:agent-network": "node scripts/build-agent-network.mjs",
     "start:agent-network": "node network-runtime/server.mjs",
-    "test:agent-network": "node --test network-runtime/test/*.test.mjs"
+    "test:agent-network": "node --check scripts/build-agent-network.mjs && node --check network-runtime/server.mjs && node --test network-runtime/test/*.test.mjs"
   }
 }
