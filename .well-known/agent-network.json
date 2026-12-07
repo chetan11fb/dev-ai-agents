@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": "1.0",
+  "protocol": "devai-agent-network/v1",
+  "name": "DEV-AI Agent Network",
+  "publisher": "chetan11fb",
+  "description": "Discoverable network of DEV-AI engineering agents. Invocation is performed by the companion runtime and requires an explicitly configured model provider.",
+  "repository": "https://github.com/chetan11fb/dev-ai-agents",
+  "registry": "https://raw.githubusercontent.com/chetan11fb/dev-ai-agents/main/registry/marketplace.json",
+  "discovery": {
+    "manifest": "/.well-known/agent-network.json",
+    "agents": "/api/agents"
+  },
+  "invocation": {
+    "method": "POST",
+    "urlTemplate": "/api/agents/{id}/invoke",
+    "requestSchema": "./schemas/invoke-request.schema.json",
+    "responseSchema": "./schemas/invoke-response.schema.json"
+  },
+  "agents": [
+    {
+      "id": "accessibility-review-agent",
+      "name": "Accessibility Review Agent",
+      "description": "accessibility review agent engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/accessibility-review-agent.agent.md",
+      "promptPath": "agents/accessibility-review-agent.agent.md",
+      "capabilities": [
+        "accessibility",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/accessibility-review-agent/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-ai-engineer",
+      "name": "Agency Ai Engineer",
+      "description": "agency ai engineer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-ai-engineer.agent.md",
+      "promptPath": "agents/agency-ai-engineer.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-ai-engineer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-api-platform-engineer",
+      "name": "Agency Api Platform Engineer",
+      "description": "agency api platform engineer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-api-platform-engineer.agent.md",
+      "promptPath": "agents/agency-api-platform-engineer.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-api-platform-engineer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-backend-architect",
+      "name": "Agency Backend Architect",
+      "description": "agency backend architect engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-backend-architect.agent.md",
+      "promptPath": "agents/agency-backend-architect.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-backend-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-code-reviewer",
+      "name": "Agency Code Reviewer",
+      "description": "agency code reviewer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-code-reviewer.agent.md",
+      "promptPath": "agents/agency-code-reviewer.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-code-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-codebase-onboarding",
+      "name": "Agency Codebase Onboarding",
+      "description": "agency codebase onboarding engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-codebase-onboarding.agent.md",
+      "promptPath": "agents/agency-codebase-onboarding.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-codebase-onboarding/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-database-optimizer",
+      "name": "Agency Database Optimizer",
+      "description": "agency database optimizer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-database-optimizer.agent.md",
+      "promptPath": "agents/agency-database-optimizer.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-database-optimizer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-frontend-developer",
+      "name": "Agency Frontend Developer",
+      "description": "agency frontend developer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-frontend-developer.agent.md",
+      "promptPath": "agents/agency-frontend-developer.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-frontend-developer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-git-workflow-master",
+      "name": "Agency Git Workflow Master",
+      "description": "agency git workflow master engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-git-workflow-master.agent.md",
+      "promptPath": "agents/agency-git-workflow-master.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-git-workflow-master/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-minimal-change",
+      "name": "Agency Minimal Change",
+      "description": "agency minimal change engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-minimal-change.agent.md",
+      "promptPath": "agents/agency-minimal-change.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-minimal-change/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-multi-agent-systems",
+      "name": "Agency Multi Agent Systems",
+      "description": "agency multi agent systems engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-multi-agent-systems.agent.md",
+      "promptPath": "agents/agency-multi-agent-systems.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-multi-agent-systems/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "agency-software-architect",
+      "name": "Agency Software Architect",
+      "description": "agency software architect engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/agency-software-architect.agent.md",
+      "promptPath": "agents/agency-software-architect.agent.md",
+      "capabilities": [
+        "agency",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/agency-software-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "ai-change-impact-analyzer",
+      "name": "Ai Change Impact Analyzer",
+      "description": "Evidence-first enterprise change-impact analyzer for user stories across projects, APIs, databases, microservices, events, Saga, Angular, tests, configuration and deployment.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/ai-change-impact-analyzer.agent.md",
+      "promptPath": "agents/ai-change-impact-analyzer.agent.md",
+      "capabilities": [
+        "ai",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/ai-change-impact-analyzer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-accessibility-tester",
+      "name": "Claude Accessibility Tester",
+      "description": "claude accessibility tester engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-accessibility-tester.agent.md",
+      "promptPath": "agents/claude-accessibility-tester.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-accessibility-tester/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-angular-architect",
+      "name": "Claude Angular Architect",
+      "description": "claude angular architect engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-angular-architect.agent.md",
+      "promptPath": "agents/claude-angular-architect.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-angular-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-backend-architect",
+      "name": "Claude Backend Architect",
+      "description": "claude backend architect engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-backend-architect.agent.md",
+      "promptPath": "agents/claude-backend-architect.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-backend-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-backend-developer",
+      "name": "Claude Backend Developer",
+      "description": "claude backend developer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-backend-developer.agent.md",
+      "promptPath": "agents/claude-backend-developer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-backend-developer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-code-architect",
+      "name": "Claude Code Architect",
+      "description": "claude code architect engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-code-architect.agent.md",
+      "promptPath": "agents/claude-code-architect.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-code-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-code-explorer",
+      "name": "Claude Code Explorer",
+      "description": "claude code explorer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-code-explorer.agent.md",
+      "promptPath": "agents/claude-code-explorer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-code-explorer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-code-reviewer",
+      "name": "Claude Code Reviewer",
+      "description": "claude code reviewer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-code-reviewer.agent.md",
+      "promptPath": "agents/claude-code-reviewer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-code-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-csharp-developer",
+      "name": "Claude Csharp Developer",
+      "description": "claude csharp developer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-csharp-developer.agent.md",
+      "promptPath": "agents/claude-csharp-developer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-csharp-developer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-csharp-expert",
+      "name": "Claude Csharp Expert",
+      "description": "claude csharp expert engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-csharp-expert.agent.md",
+      "promptPath": "agents/claude-csharp-expert.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-csharp-expert/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-debugger",
+      "name": "Claude Debugger",
+      "description": "claude debugger engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-debugger.agent.md",
+      "promptPath": "agents/claude-debugger.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-debugger/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-dotnet-core-expert",
+      "name": "Claude Dotnet Core Expert",
+      "description": "claude dotnet core expert engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-dotnet-core-expert.agent.md",
+      "promptPath": "agents/claude-dotnet-core-expert.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-dotnet-core-expert/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-frontend-developer",
+      "name": "Claude Frontend Developer",
+      "description": "claude frontend developer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-frontend-developer.agent.md",
+      "promptPath": "agents/claude-frontend-developer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-frontend-developer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-fullstack-developer",
+      "name": "Claude Fullstack Developer",
+      "description": "claude fullstack developer engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-fullstack-developer.agent.md",
+      "promptPath": "agents/claude-fullstack-developer.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-fullstack-developer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-playwright-tester",
+      "name": "Claude Playwright Tester",
+      "description": "claude playwright tester engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-playwright-tester.agent.md",
+      "promptPath": "agents/claude-playwright-tester.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-playwright-tester/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "claude-refactoring-specialist",
+      "name": "Claude Refactoring Specialist",
+      "description": "claude refactoring specialist engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/claude-refactoring-specialist.agent.md",
+      "promptPath": "agents/claude-refactoring-specialist.agent.md",
+      "capabilities": [
+        "claude",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/claude-refactoring-specialist/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-accessibility",
+      "name": "Dev Ai Accessibility",
+      "description": "dev ai accessibility engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-accessibility.agent.md",
+      "promptPath": "agents/dev-ai-accessibility.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-accessibility/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ado-story-writer",
+      "name": "Dev Ai Ado Story Writer",
+      "description": "Evidence-first Azure Boards User Story and Bug authoring for .NET full-stack, microservices, Saga, API and SQL projects; verifies project/team/iteration/tags and requires approval before creating work items.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ado-story-writer.agent.md",
+      "promptPath": "agents/dev-ai-ado-story-writer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ado-story-writer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-angular",
+      "name": "Dev Ai Angular",
+      "description": "dev ai angular engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-angular.agent.md",
+      "promptPath": "agents/dev-ai-angular.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-angular/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-api-review",
+      "name": "Dev Ai Api Review",
+      "description": "dev ai api review engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-api-review.agent.md",
+      "promptPath": "agents/dev-ai-api-review.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-api-review/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-architecture",
+      "name": "Dev Ai Architecture",
+      "description": "dev ai architecture engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-architecture.agent.md",
+      "promptPath": "agents/dev-ai-architecture.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-architecture/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-bug-fix",
+      "name": "Dev Ai Bug Fix",
+      "description": "dev ai bug fix engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-bug-fix.agent.md",
+      "promptPath": "agents/dev-ai-bug-fix.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-bug-fix/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-code-review",
+      "name": "Dev Ai Code Review",
+      "description": "dev ai code review engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-code-review.agent.md",
+      "promptPath": "agents/dev-ai-code-review.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-code-review/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-database-review",
+      "name": "Dev Ai Database Review",
+      "description": "dev ai database review engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-database-review.agent.md",
+      "promptPath": "agents/dev-ai-database-review.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-database-review/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-domain-knowledge",
+      "name": "Dev Ai Domain Knowledge",
+      "description": "dev ai domain knowledge engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-domain-knowledge.agent.md",
+      "promptPath": "agents/dev-ai-domain-knowledge.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-domain-knowledge/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-dotnet",
+      "name": "Dev Ai Dotnet",
+      "description": "dev ai dotnet engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-dotnet.agent.md",
+      "promptPath": "agents/dev-ai-dotnet.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-dotnet/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-dotnet-microservices",
+      "name": "Dev Ai Dotnet Microservices",
+      "description": "Production-grade .NET microservices agent for APIs, Azure Service Bus, events, consumers, retries, idempotency, outbox, Saga orchestration/compensation, external services, contracts, observability and failure handling.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-dotnet-microservices.agent.md",
+      "promptPath": "agents/dev-ai-dotnet-microservices.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-dotnet-microservices/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-architect",
+      "name": "Dev Ai Ecc Architect",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-architect.agent.md",
+      "promptPath": "agents/dev-ai-ecc-architect.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-build-error-resolver",
+      "name": "Dev Ai Ecc Build Error Resolver",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-build-error-resolver.agent.md",
+      "promptPath": "agents/dev-ai-ecc-build-error-resolver.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-build-error-resolver/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-code-reviewer",
+      "name": "Dev Ai Ecc Code Reviewer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-code-reviewer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-code-reviewer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-code-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-database-reviewer",
+      "name": "Dev Ai Ecc Database Reviewer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-database-reviewer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-database-reviewer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-database-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-doc-updater",
+      "name": "Dev Ai Ecc Doc Updater",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-doc-updater.agent.md",
+      "promptPath": "agents/dev-ai-ecc-doc-updater.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-doc-updater/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-e2e-runner",
+      "name": "Dev Ai Ecc E2e Runner",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-e2e-runner.agent.md",
+      "promptPath": "agents/dev-ai-ecc-e2e-runner.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-e2e-runner/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-performance-optimizer",
+      "name": "Dev Ai Ecc Performance Optimizer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-performance-optimizer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-performance-optimizer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-performance-optimizer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-planner",
+      "name": "Dev Ai Ecc Planner",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-planner.agent.md",
+      "promptPath": "agents/dev-ai-ecc-planner.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-planner/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-pr-test-analyzer",
+      "name": "Dev Ai Ecc Pr Test Analyzer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-pr-test-analyzer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-pr-test-analyzer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-pr-test-analyzer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-refactor-cleaner",
+      "name": "Dev Ai Ecc Refactor Cleaner",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-refactor-cleaner.agent.md",
+      "promptPath": "agents/dev-ai-ecc-refactor-cleaner.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-refactor-cleaner/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-security-reviewer",
+      "name": "Dev Ai Ecc Security Reviewer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-security-reviewer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-security-reviewer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-security-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-silent-failure-hunter",
+      "name": "Dev Ai Ecc Silent Failure Hunter",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-silent-failure-hunter.agent.md",
+      "promptPath": "agents/dev-ai-ecc-silent-failure-hunter.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-silent-failure-hunter/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-spec-miner",
+      "name": "Dev Ai Ecc Spec Miner",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-spec-miner.agent.md",
+      "promptPath": "agents/dev-ai-ecc-spec-miner.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-spec-miner/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-tdd-guide",
+      "name": "Dev Ai Ecc Tdd Guide",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-tdd-guide.agent.md",
+      "promptPath": "agents/dev-ai-ecc-tdd-guide.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-tdd-guide/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-ecc-typescript-reviewer",
+      "name": "Dev Ai Ecc Typescript Reviewer",
+      "description": "ECC-inspired DEV-AI adaptation for enterprise full-stack development.",
+      "version": "0.3.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-ecc-typescript-reviewer.agent.md",
+      "promptPath": "agents/dev-ai-ecc-typescript-reviewer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-ecc-typescript-reviewer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-fullstack-engineer",
+      "name": "Dev Ai Fullstack Engineer",
+      "description": "dev ai fullstack engineer engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-fullstack-engineer.agent.md",
+      "promptPath": "agents/dev-ai-fullstack-engineer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-fullstack-engineer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-legacy-dotnet",
+      "name": "Dev Ai Legacy Dotnet",
+      "description": "dev ai legacy dotnet engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-legacy-dotnet.agent.md",
+      "promptPath": "agents/dev-ai-legacy-dotnet.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-legacy-dotnet/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-performance",
+      "name": "Dev Ai Performance",
+      "description": "dev ai performance engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-performance.agent.md",
+      "promptPath": "agents/dev-ai-performance.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-performance/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-project-health-auditor",
+      "name": "Dev Ai Project Health Auditor",
+      "description": "Read-only evidence-first health audit across build, tests, dependencies, security, maintainability, CI/CD and operations for any repository.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-project-health-auditor.agent.md",
+      "promptPath": "agents/dev-ai-project-health-auditor.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-project-health-auditor/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-qa",
+      "name": "Dev Ai Qa",
+      "description": "dev ai qa engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-qa.agent.md",
+      "promptPath": "agents/dev-ai-qa.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-qa/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-refactoring",
+      "name": "Dev Ai Refactoring",
+      "description": "dev ai refactoring engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-refactoring.agent.md",
+      "promptPath": "agents/dev-ai-refactoring.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-refactoring/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-sdd",
+      "name": "Dev Ai Sdd",
+      "description": "Global repository-agnostic SDD agent with revision-bound approvals, multi-story feature specifications, cross-project dependency-aware implementation, traceability, validation and convergence.",
+      "version": "1.5.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-sdd.agent.md",
+      "promptPath": "agents/dev-ai-sdd.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-sdd/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-security",
+      "name": "Dev Ai Security",
+      "description": "dev ai security engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-security.agent.md",
+      "promptPath": "agents/dev-ai-security.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-security/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-swarm-orchestrator",
+      "name": "Dev Ai Swarm Orchestrator",
+      "description": "Evidence-first multi-story, multi-project orchestrator with story/AC traceability, dependency DAGs, contract barriers, safe task routing, failure-aware resume, integration and verification.",
+      "version": "1.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-swarm-orchestrator.agent.md",
+      "promptPath": "agents/dev-ai-swarm-orchestrator.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-swarm-orchestrator/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dev-ai-test-engineer",
+      "name": "Dev Ai Test Engineer",
+      "description": "dev ai test engineer engineering agent from the DEV-AI catalog.",
+      "version": "0.2.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dev-ai-test-engineer.agent.md",
+      "promptPath": "agents/dev-ai-test-engineer.agent.md",
+      "capabilities": [
+        "dev",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dev-ai-test-engineer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "documentation-agent",
+      "name": "Documentation Agent",
+      "description": "documentation agent engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/documentation-agent.agent.md",
+      "promptPath": "agents/documentation-agent.agent.md",
+      "capabilities": [
+        "documentation",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/documentation-agent/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "dynatrace-expert",
+      "name": "Dynatrace Expert",
+      "description": "Dynatrace observability and security expert for incidents, deployments, errors, performance, release validation, vulnerabilities and DQL.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/dynatrace-expert.agent.md",
+      "promptPath": "agents/dynatrace-expert.agent.md",
+      "capabilities": [
+        "dynatrace",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/dynatrace-expert/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "fullstack-imlement-code-agent",
+      "name": "Fullstack Imlement Code Agent",
+      "description": "fullstack imlement code agent engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/fullstack-Imlement-code-agent.agent.md",
+      "promptPath": "agents/fullstack-Imlement-code-agent.agent.md",
+      "capabilities": [
+        "fullstack",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/fullstack-imlement-code-agent/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "sdd-working",
+      "name": "Sdd Working",
+      "description": "User-friendly Spec-Driven Development agent with plain-language clarification, revision-bound approvals, evidence-first planning, and safe implementation gates.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/sdd.working.agent.md",
+      "promptPath": "agents/sdd.working.agent.md",
+      "capabilities": [
+        "sdd",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/sdd-working/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "token-efficient-fullstack",
+      "name": "Token Efficient Fullstack",
+      "description": "token efficient fullstack engineering agent from the DEV-AI catalog.",
+      "version": "0.1.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/token-efficient-fullstack.agent.md",
+      "promptPath": "agents/token-efficient-fullstack.agent.md",
+      "capabilities": [
+        "token",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/token-efficient-fullstack/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "wshobson-cloud-architect",
+      "name": "Wshobson Cloud Architect",
+      "description": "wshobson cloud architect engineering agent from the DEV-AI catalog.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/wshobson-cloud-architect.agent.md",
+      "promptPath": "agents/wshobson-cloud-architect.agent.md",
+      "capabilities": [
+        "wshobson",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/wshobson-cloud-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "wshobson-csharp-pro",
+      "name": "Wshobson Csharp Pro",
+      "description": "wshobson csharp pro engineering agent from the DEV-AI catalog.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/wshobson-csharp-pro.agent.md",
+      "promptPath": "agents/wshobson-csharp-pro.agent.md",
+      "capabilities": [
+        "wshobson",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/wshobson-csharp-pro/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "wshobson-dotnet-architect",
+      "name": "Wshobson Dotnet Architect",
+      "description": "wshobson dotnet architect engineering agent from the DEV-AI catalog.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/wshobson-dotnet-architect.agent.md",
+      "promptPath": "agents/wshobson-dotnet-architect.agent.md",
+      "capabilities": [
+        "wshobson",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/wshobson-dotnet-architect/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    },
+    {
+      "id": "wshobson-legacy-modernizer",
+      "name": "Wshobson Legacy Modernizer",
+      "description": "wshobson legacy modernizer engineering agent from the DEV-AI catalog.",
+      "version": "1.0.0",
+      "source": "https://github.com/chetan11fb/dev-ai-agents/blob/main/agents/wshobson-legacy-modernizer.agent.md",
+      "promptPath": "agents/wshobson-legacy-modernizer.agent.md",
+      "capabilities": [
+        "wshobson",
+        "engineering-agent"
+      ],
+      "endpoint": "/api/agents/wshobson-legacy-modernizer/invoke",
+      "inputSchema": "./schemas/invoke-request.schema.json",
+      "outputSchema": "./schemas/invoke-response.schema.json"
+    }
+  ]
+}
