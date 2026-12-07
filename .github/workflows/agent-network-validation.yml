@@ -1,0 +1,22 @@
+name: DEV-AI Agent Network Validation
+
+on:
+  push:
+    branches: [main, "feat/open-agentic-web-network"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-agent-network:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install package dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Regenerate discoverable agent manifests
+        run: npm run build:agent-network
+      - name: Run repository and agent network tests
+        run: npm test

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DEV-AI Agent Invocation Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "input"
+  ],
+  "properties": {
+    "input": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000,
+      "description": "Task or question for the selected agent."
+    },
+    "context": {
+      "type": "string",
+      "maxLength": 20000,
+      "description": "Optional relevant project context. Do not include secrets."
+    },
+    "responseFormat": {
+      "type": "string",
+      "enum": [
+        "text",
+        "json"
+      ],
+      "default": "text"
+    }
+  }
+}

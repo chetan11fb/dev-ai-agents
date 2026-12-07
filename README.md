@@ -557,3 +557,18 @@ The registry entries are the app/CLI source of truth. The prompt target is `docs
 **Safety defaults:** detect host capabilities before claiming parallel execution; isolate every editing worker or serialize edits; pin base/contract revisions; inspect real diffs and test evidence; never auto-merge, deploy, discard unmerged work, or expose secrets. Competing implementations are reserved for high-value uncertainty, not routine changes.
 
 Reference reading: [Orca worktrees](https://www.onorca.dev/docs/model/worktrees), [Orca orchestration](https://www.onorca.dev/docs/cli/orchestration), [Orca diff annotations](https://www.onorca.dev/docs/review/annotate-ai-diff), and [Orca parallel-agent recipe](https://www.onorca.dev/docs/recipes/parallel-agents). This is a DEV-AI-native adaptation, not copied Orca implementation code.
+
+
+## 🌐 DEV-AI Agent Network
+
+The companion network adapter exposes the existing Markdown agent catalog without replacing the VS Code/Copilot installer.
+
+- Machine-readable catalog: `network/agent-network.json` and `/.well-known/agent-network.json`, generated from `registry/marketplace.json`.
+- Discovery: `GET /.well-known/agent-network.json` and `GET /api/agents`.
+- Browser UI: `network-runtime/server.mjs` serves an interactive agent selector.
+- Invocation: `POST /api/agents/:id/invoke` loads the selected agent prompt and calls a configured OpenAI-compatible Chat Completions endpoint. Missing provider configuration returns HTTP 503, never a mock response.
+- Request/response JSON Schemas: `network/schemas/`.
+
+Run with Node.js 18+: `npm run build:agent-network` then `OPENAI_API_KEY=... OPENAI_MODEL=... npm run start:agent-network`. Open `http://localhost:4173`.
+
+Before public deployment, place authentication, rate limiting, quotas, HTTPS, abuse protection and observability in front of invocation endpoints. This is a versioned DEV-AI adapter, not a claim of certification against an external Open Agentic Web/A2A schema; map it to the challenge's exact mandatory schema if one is specified.
