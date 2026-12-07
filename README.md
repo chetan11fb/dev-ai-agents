@@ -563,7 +563,7 @@ Reference reading: [Orca worktrees](https://www.onorca.dev/docs/model/worktrees)
 
 The companion network adapter exposes the existing Markdown agent catalog without replacing the VS Code/Copilot installer.
 
-- Machine-readable catalog: `network/agent-network.json`, generated from `registry/marketplace.json`.
+- Machine-readable catalog: `network/agent-network.json` and `/.well-known/agent-network.json`, generated from `registry/marketplace.json`.
 - Discovery: `GET /.well-known/agent-network.json` and `GET /api/agents`.
 - Browser UI: `network-runtime/server.mjs` serves an interactive agent selector.
 - Invocation: `POST /api/agents/:id/invoke` loads the selected agent prompt and calls a configured OpenAI-compatible Chat Completions endpoint. Missing provider configuration returns HTTP 503, never a mock response.
