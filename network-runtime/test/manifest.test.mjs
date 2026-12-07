@@ -14,3 +14,9 @@ test("network manifest is valid and every agent maps to a source prompt", async 
     await readFile(new URL("../../" + agent.promptPath, import.meta.url), "utf8");
   }
 });
+
+test("well-known discovery manifest stays in sync with generated manifest", async () => {
+  const primary = await readFile(new URL("../../network/agent-network.json", import.meta.url), "utf8");
+  const discovery = await readFile(new URL("../../.well-known/agent-network.json", import.meta.url), "utf8");
+  assert.equal(JSON.stringify(JSON.parse(discovery)), JSON.stringify(JSON.parse(primary)));
+});
