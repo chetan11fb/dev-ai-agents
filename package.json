@@ -13,7 +13,9 @@
     "installer",
     "README.md",
     "LICENSE",
-    "scripts"
+    "scripts",
+    "network",
+    "network-runtime"
   ],
   "engines": {
     "node": ">=18"
